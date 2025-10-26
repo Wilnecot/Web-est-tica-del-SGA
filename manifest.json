@@ -1,0 +1,21 @@
+{
+  "name": "Sistema de Gestión de Apiarios",
+  "short_name": "SGA",
+  "description": "Plataforma profesional para administrar apiarios, colmenas, inspecciones y cosechas de miel",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#065F46",
+  "theme_color": "#065F46",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "agriculture"],
+  "lang": "es",
+  "dir": "ltr"
+}

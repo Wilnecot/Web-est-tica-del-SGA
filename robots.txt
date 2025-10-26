@@ -1,0 +1,11 @@
+# robots.txt para Sistema de Gestión de Apiarios
+# Permite el rastreo completo del sitio
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://apimarket.github.io/sga/sitemap.xml
+
+# Crawl-delay (opcional, ajustar según necesidad)
+# Crawl-delay: 1

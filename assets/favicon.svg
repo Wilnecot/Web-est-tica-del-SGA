@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexágono (panal de abeja) -->
+  <path d="M32 8L50 18V42L32 52L14 42V18L32 8Z" fill="#F59E0B" stroke="#065F46" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Hexágono interior -->
+  <path d="M32 18L42 24V36L32 42L22 36V24L32 18Z" fill="#FCD34D" stroke="#065F46" stroke-width="2"/>
+  <!-- Detalle central -->
+  <circle cx="32" cy="30" r="4" fill="#065F46"/>
+</svg>

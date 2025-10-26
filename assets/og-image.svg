@@ -1,0 +1,32 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo degradado -->
+  <rect width="1200" height="630" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Hexágonos decorativos -->
+  <g opacity="0.2">
+    <path d="M100 100L150 125V175L100 200L50 175V125L100 100Z" fill="#F59E0B"/>
+    <path d="M1100 450L1150 475V525L1100 550L1050 525V475L1100 450Z" fill="#FCD34D"/>
+    <path d="M200 500L250 525V575L200 600L150 575V525L200 500Z" fill="#F59E0B"/>
+  </g>
+  
+  <!-- Hexágono principal -->
+  <path d="M600 150L700 200V300L600 350L500 300V200L600 150Z" fill="#F59E0B" stroke="#FCD34D" stroke-width="4"/>
+  <path d="M600 200L660 230V290L600 320L540 290V230L600 200Z" fill="#FCD34D"/>
+  
+  <!-- Texto -->
+  <text x="600" y="420" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    Sistema de Gestión
+  </text>
+  <text x="600" y="490" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    de Apiarios
+  </text>
+  <text x="600" y="550" font-family="Arial, sans-serif" font-size="32" fill="#FCD34D" text-anchor="middle">
+    ApiMarket S.A.S
+  </text>
+</svg>
